@@ -1,0 +1,217 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fontes */
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* Variáveis */
+/* :root {
+  --color-primary: #000;
+  --color-secondary: #fff;
+} */
+
+/* Estilos gerais */
+body {
+  background-color: #f9f9f9;
+}
+
+.container {
+  display: flex;
+  flex-flow: row nowrap;
+  max-width: 1920px;
+  gap: 24px;
+}
+
+.container2 {
+  display: flex;
+}
+/* Menu */
+.menu {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 24px;
+  width: 100vw;
+}
+
+.menu-esquerda {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pesquisa {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  background-color: #fff;
+  border: 1px solid #cccccc;
+  width: 346px;
+  height: 40px;
+}
+
+.botao-pesquisa {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8f8f8;
+  width: 57px;
+  height: 40px;
+  border: 1px solid #cccccc;
+}
+
+.menu-direita {
+  display: flex;
+  width: 130px;
+  height: 34px;
+  justify-content: space-between;
+  align-items: center;
+}
+/* Sidebar */
+.sidebar {
+  display: flex;
+  flex-flow: column nowrap;
+  flex-basis: 218px;
+  background-color: #fff;
+  width: 218px;
+  height: 968px;
+  gap: 22px;
+  padding-top: 24px;
+  padding-left: 24px;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+}
+
+.inicio {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 75px;
+  height: 24px;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+}
+
+.explorar {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 91px;
+  height: 24px;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.inscricoes {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 105px;
+  height: 24px;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.youtube-music {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 136px;
+  height: 24px;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.videos-que-gostei {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 150px;
+  height: 24px;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.assistir-mais-tarde {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 160px;
+  height: 24px;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.downloads {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 100px;
+  height: 24px;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+.filmes {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 55px;
+  height: 24px;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+.aprender {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 65px;
+  height: 24px;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+.esportes {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 75px;
+  height: 24px;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+/* principal */
+.principal {
+  display: grid;
+  grid-template-columns: repeat(4, 282px);
+  grid-template-rows: repeat(3, 262px);
+  gap: 16px;
+  padding-left: 28px;
+  padding-top: 36px;
+  justify-items: stretch;
+}
+
+.avatar-subtitulo {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 10px;
+  margin: 10px;
+  width: 249px;
+  height: 74px;
+}
+
+.avatar-subtitulo > p {
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+span {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+}
